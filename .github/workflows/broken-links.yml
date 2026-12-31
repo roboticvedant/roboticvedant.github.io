@@ -48,6 +48,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: true
+          lycheeVersion: v0.25.0
           # Check portfolio links, not theme documentation, Liquid, or archived reports.
           # Use Crossref for DOI checks; some journal sites block automated requests.
           # Local destinations are checked after Jekyll renders the site.
@@ -55,3 +56,10 @@ jobs:
             --root-dir . --scheme https --scheme http --exclude-path _pages/404.md
             --remap '^https://doi.org/(.*)$ https://api.crossref.org/works/$1'
             --verbose --no-progress '_pages/*.md' '_projects/*.md'
+
+      - name: Show failing links in check annotations
+        if: failure() && hashFiles('lychee/out.md') != ''
+        run: |
+          while IFS= read -r issue; do
+            printf '::error::%s\n' "${issue//%/%25}"
+          done < <(grep -E '^(### Errors in |\* )' lychee/out.md | head -20)
