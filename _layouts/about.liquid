@@ -25,50 +25,17 @@ layout: default
             {% assign profile_image_class = 'img-fluid z-depth-1
       rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 95vw{% endcapture %}
           {% assign profile_image_alt = page.profile.image_alt | default: page.profile.image %}
           {%
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_image_alt
-            cache_bust=true id="profile-picture"
+            width="694" height="694" id="profile-picture"
           %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
       </div>
-      <!-- Cycle profile picture on each reload (client-side) -->
-      <script>
-        (function() {
-          try {
-            const pictures = {{ site.profile_pictures | jsonify }};
-            if (pictures && pictures.length > 0) {
-              const storageKey = 'profilePicIndex';
-              let idx = parseInt(localStorage.getItem(storageKey), 10);
-              if (isNaN(idx) || idx < 0) idx = 0;
-              const chosen = pictures[idx % pictures.length];
-              // advance index for next load
-              localStorage.setItem(storageKey, ((idx + 1) % pictures.length));
-
-              const profileFigure = document.getElementById('profile-picture');
-              if (profileFigure) {
-                // remove responsive <source> nodes so the modified <img> is used
-                profileFigure.querySelectorAll('source.responsive-img-srcset').forEach(function(s) { s.remove(); });
-                const img = profileFigure.querySelector('img');
-                if (img) {
-                  const base = '{{ "/" | relative_url }}';
-                  img.removeAttribute('srcset');
-                  img.removeAttribute('sizes');
-                  img.src = base + 'assets/img/' + chosen + '?v=' + Date.now();
-                  img.srcset = '';
-                }
-              }
-            }
-          } catch (e) {
-            console.error('Error cycling profile picture', e);
-          }
-        })();
-      </script>
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>

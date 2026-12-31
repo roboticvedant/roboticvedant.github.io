@@ -1,5 +1,5 @@
 %% ============================================================
-%%  Vedant K. Naik -- Resume
+%%  Vedant Naik -- Resume
 %%  Overleaf / pdfLaTeX compatible (no engine change needed)
 %%
 %%  HOW TO ADD / EDIT CONTENT:
@@ -91,17 +91,17 @@
 % -- HEADER ------------------------------------------------------------------
 \begin{center}
   {\fontsize{16}{19}\selectfont\itshape \myName}\\[3pt]
-  \myCity~|~\href{mailto:\myEmail}{\myEmail}~|~\myPhone~|~%
-  \href{https://\myLinkedIn}{\myLinkedIn}~|~%
-  \href{https://\myGithub}{\myGithub}
+  \myLocation~|~\href{mailto:\myEmail}{\myEmail}~|~%
+  \href{https://\myWebsite/}{\myWebsite}~|~%
+  \href{https://\myLinkedIn}{LinkedIn}~|~%
+  \href{https://\myGithub}{GitHub}
 \end{center}
 \vspace{2pt}
-\noindent Electrical Engineering student specializing in robotics, embedded systems, and control, with hands-on experience in firmware and system prototyping, seeking opportunities to drive innovation and devise intelligent systems.
 
 % -- EDUCATION ---------------------------------------------------------------
 \section*{Education}
 
-\edu{\eduSchoolFull}{\myLocation}
+\edu{\eduSchoolFull}{East Lansing, MI}
     {\eduDegreeFull, GPA: \eduGpa}{\eduDatesFull}
 
 \activities{IEEE South East Michigan-Chapter, Tau-Beta-Pi, MSU Solar Racing, PoliMOVE-MSU Autonomous Racing Team}
@@ -110,12 +110,17 @@
 \section*{Experience}
 
 %------------------------------------------------------------
-\job{Tesla Motors}{Palo Alto, CA}
+\job{Tesla}{California}
+    {Software Engineer, Drive Inverter Firmware}{June 2026 -- Present}
+\begin{bullets}
+  \item Develop firmware for SiC traction inverters, focusing on motor control and fault response.
+\end{bullets}
+
+\job{Tesla}{Palo Alto, CA}
     {Integration Engineering Intern}{August 2025 -- December 2025}
 \begin{bullets}
-  \item Led cross-functional debugging with Motor Controls, Hardware, and Firmware teams to resolve drive-inverter firmware issues and improve system safety and service routine reliability.
-  \item Expanded PIL infrastructure with 2+ motor models and a model-generation pipeline to extend drive-inverter firmware test suites to additional motor variants, improving control evaluation and regression readiness.
-  \item Supported Drive Inverter firmware configurations for a new Drive Unit program, enabling downstream teams to begin validation on schedule and reducing integration delays.
+  \item Debugged drive inverter firmware with the motor controls and hardware teams to improve system safety and service routine reliability.
+  \item Added two motor models and a model-generation pipeline to expand processor-in-the-loop regression tests. Supported drive inverter firmware integration and validation.
 \end{bullets}
 
 %------------------------------------------------------------
@@ -129,7 +134,7 @@
 
 %------------------------------------------------------------
 \job{Smart Microsystems Lab, Michigan State University}{East Lansing, MI}
-    {Undergraduate Research Assistant}{August 2023 -- Present}
+    {Undergraduate Research Assistant}{August 2023 -- May 2026}
 \begin{bullets}
   \item Modeled a nonlinear strain sensor with significant temporal dynamics using a Time-Delay Neural Network (TDNN), achieving an R\textsuperscript{2} $>$ 0.98. Work resulted in a journal publication (DOI: 10.1088/1361-665X/adb2c7).
   \item Engineered an autonomous robotic blimp with 4-thruster configuration, IMU, WiFi, and LoRa connectivity; developed microcontroller PCB and firmware with micro-ROS architecture to streamline algorithm development between low-level and high-level control systems.

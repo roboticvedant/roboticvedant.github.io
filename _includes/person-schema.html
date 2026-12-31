@@ -2,60 +2,39 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://roboticvedant.com/#me",
-    "name": "Vedant K. Naik",
-    "alternateName": "Vedant Naik",
-    "url": "https://roboticvedant.com/",
-    "image": "https://roboticvedant.com/assets/img/prof_pic_plain_shirt-480.webp",
-    "email": "vedant@roboticvedant.com",
-    "description": "I want to build the next generation of disruptive automotive systems and lead the teams that do it. I model first, build second, and solve hard problems across electrical, mechanical and software boundaries.",
+    "@id": {{ home | append: '#me' | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "alternateName": "Vedant K. Naik",
+    "url": {{ home | jsonify }},
+    "image": {{ site.og_image | absolute_url | jsonify }},
+    "email": {{ site.data.socials.email | jsonify }},
+    "description": "Firmware engineer on SiC traction inverters: fault response, motor control, and embedded systems. B.S. Electrical Engineering, Michigan State University. Background in robotics, autonomy, and soft-robotics research.",
 
-    "jobTitle": "Building smart systems and solving hard problems",
+    "jobTitle": "Firmware Engineer",
     "worksFor": {
       "@type": "Organization",
       "name": "Tesla",
       "url": "https://www.tesla.com/"
     },
 
-    "hasOccupation": [
-      {
-        "@type": "Role",
-        "roleName": "Software Integration Engineer Intern, Drive Inverter Firmware",
-        "startDate": "2025-08",
-        "endDate": "2025-12",
-        "memberOf": {
-          "@type": "Organization",
-          "name": "Tesla",
-          "url": "https://www.tesla.com/"
-        }
-      },
-      {
-        "@type": "Role",
-        "roleName": "ADAS Sensor Hardware Engineer Intern",
-        "startDate": "2025-05",
-        "endDate": "2025-08",
-        "memberOf": {
-          "@type": "Organization",
-          "name": "Lucid Motors",
-          "url": "https://www.lucidmotors.com/"
-        }
-      },
-      {
-        "@type": "Role",
-        "roleName": "Undergraduate Researcher",
-        "startDate": "2023-08",
-        "memberOf": {
-          "@type": "Organization",
-          "name": "Smart Microsystems Lab, Michigan State University",
-          "url": "https://www.egr.msu.edu/sml/"
-        }
-      }
-    ],
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Software Engineer, Drive Inverter Firmware"
+    },
 
     "alumniOf": {
       "@type": "CollegeOrUniversity",
       "name": "Michigan State University",
-      "url": "https://www.egr.msu.edu/"
+      "url": "https://www.msu.edu/"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "name": "B.S. Electrical Engineering",
+      "recognizedBy": {
+        "@type": "CollegeOrUniversity",
+        "name": "Michigan State University"
+      }
     },
 
     "award": [
@@ -65,59 +44,37 @@
       "Tau Beta Pi Engineering Honor Society"
     ],
 
-    "homeLocation": [
-      {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "East Lansing",
-          "addressRegion": "MI",
-          "addressCountry": "US"
-        }
-      },
-      {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "San Francisco Bay Area",
-          "addressRegion": "CA",
-          "addressCountry": "US"
-        }
-      },
-      {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Vadodara",
-          "addressRegion": "GJ",
-          "addressCountry": "IN"
-        }
+    "homeLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Francisco Bay Area",
+        "addressRegion": "CA",
+        "addressCountry": "US"
       }
-    ],
+    },
 
     "knowsAbout": [
-      "Robotics",
-      "Soft Robotics",
-      "Embedded Systems",
-      "Control Systems",
-      "Autonomous Vehicles",
-      "ADAS",
-      "Firmware",
       "Firmware Development",
-      "Power Electronics",
+      "Embedded Systems",
       "Motor Control",
       "Field-Oriented Control",
-      "Autonomous Systems",
-      "ADAS (Advanced Driver Assistance Systems)",
-      "Time-Delay Neural Networks",
-      "System Design",
+      "Traction Inverters",
+      "Silicon Carbide (SiC) Power Electronics",
+      "Power Electronics",
+      "Fault Detection and Response",
       "Functional Safety",
-      "Automotive Systems",
-      "HARA (Hazard Analysis and Risk Assessment)",
       "FMEA (Failure Mode and Effects Analysis)",
-      "Software-in-the-Loop (SIL) Testing",
+      "HARA (Hazard Analysis and Risk Assessment)",
       "Hardware-in-the-Loop (HIL) Testing",
-      "Drive Inverter Integration"
+      "Software-in-the-Loop (SIL) Testing",
+      "Control Systems",
+      "Automotive Systems",
+      "ADAS (Advanced Driver Assistance Systems)",
+      "Autonomous Vehicles",
+      "Robotics",
+      "Soft Robotics",
+      "Time-Delay Neural Networks"
     ],
 
     "subjectOf": [
@@ -190,18 +147,14 @@
     ],
 
     "sameAs": [
-      "https://linkedin.com/in/vedantknaik/",
-      "https://github.com/roboticvedant",
-      "https://scholar.google.com/citations?user=87iPAZ0AAAAJ",
-      "https://orcid.org/0009-0002-1231-8932",
-      "https://www.egr.msu.edu/~naikveda/",
-      "https://smlab.msu.edu/people/",
-      "https://www.epowerhubs.com/about-us",
+      {{ site.data.socials.linkedin_username | prepend: 'https://www.linkedin.com/in/' | jsonify }},
+      {{ site.data.socials.github_username | prepend: 'https://github.com/' | jsonify }},
+      {{ site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' | jsonify }},
+      {{ site.data.socials.orcid_id | prepend: 'https://orcid.org/' | jsonify }},
       "https://x.com/vedantknaik1",
       "https://www.youtube.com/@VedantNaik1",
       "https://devpost.com/v-k-naik2004",
-      "https://leetcode.com/u/roboticvedant/",
-      "https://www.roboticvedant.com/"
+      "https://leetcode.com/u/roboticvedant/"
     ]
   }
 </script>

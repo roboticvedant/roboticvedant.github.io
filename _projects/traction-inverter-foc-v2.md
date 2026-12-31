@@ -3,6 +3,9 @@ layout: page
 title: Traction Inverter (FOC v2)
 description: Second-generation SiC traction inverter for solar racing — improved power stage, control firmware, and system integration.
 img: assets/img/LysanderInverter489/lysanderInverter3D_altium.jpg
+additional_images:
+  - assets/img/LysanderInverter489/teamPic489FOC.jpg
+  - assets/img/LysanderInverter489/firstSpinSetup.png
 importance: 2
 category: Solar Car
 giscus_comments: true
@@ -13,8 +16,6 @@ giscus_comments: true
     {% include figure.liquid loading="eager" path="assets/img/LysanderInverter489/msu_srt.png" title="MSU Solar Racing Team" class="img-fluid rounded" %}
   </div>
 </div>
-
-# Traction Inverter — FOC Inverter v2
 
 **Collaborators:** Owen Winegar, Abdallah Daha, Dakota Farwell
 **Advisor:** Dr. Omid Beik
@@ -45,10 +46,10 @@ This is a four-person senior design effort, with each member leading a distinct 
   </div>
 </div>
 <div class="caption">
-  The ECE 489 traction inverter team — Vedant K. Naik, Owen Winegar, Abdallah Daha, and Dakota Farwell.
+  The ECE 489 traction inverter team — Vedant Naik, Owen Winegar, Abdallah Daha, and Dakota Farwell.
 </div>
 
-- **Vedant K. Naik** _(ECE — Senior)_ — Led system-level control and firmware development, including PMSM modeling, control-law derivation, simulation, and the fault/state-machine logic. Also contributed to sensing-hardware development and the overall safety philosophy.
+- **Vedant Naik** _(ECE — Senior)_ — Led system-level control and firmware development, including PMSM modeling, control-law derivation, simulation, and the fault/state-machine logic. Also contributed to sensing-hardware development and the overall safety philosophy.
 - **Owen Winegar** _(ECE — Senior)_ — Led the SiC power-stage development, including the FET-related power stage and associated gate-drive hardware. Drove hardware bring-up and contributed to the hardware architecture.
 - **Abdallah Daha** _(ECE — Senior)_ — Led the low-voltage power rails and the final layout/integration of the inverter subcircuits. Drove hardware assembly and bring-up.
 - **Dakota Farwell** _(ECE — Senior)_ — Led the thermal design and simulation effort for the controller and housing, and led project operations including test coordination and component ordering.

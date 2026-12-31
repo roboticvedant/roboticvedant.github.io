@@ -1,5 +1,5 @@
 <table class="table table-cv table-sm table-borderless table-responsive table-cv-map">
-  {% assign skip_basics = 'image,profiles,location' | split: ',' %}
+  {% assign skip_basics = 'image,profiles,location,phone' | split: ',' %}
   {% for content in data[1] %}
     {%
       if (content[1] == "") or (skip_basics contains
@@ -18,8 +18,6 @@
         {% elsif content[0] == 'email' %}
           {% assign email_display = content[1] | replace: '@', '(at)' | replace: '.', '(dot)' %}
           <a href="mailto:{{ content[1] | encode_email }}" target="_blank">{{ email_display }}</a>
-        {% elsif content[0] == 'phone' %}
-          <a href="tel:{{ content[1] }}">{{ content[1] }}</a>
         {% else %}
           {{ content[1] }}
         {% endif %}
