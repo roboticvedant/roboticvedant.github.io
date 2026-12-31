@@ -11,48 +11,48 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "My Work.",
+          description: "Research papers by Vedant Naik and collaborators at Michigan State University on stretchable strain sensors and pneumatic control for soft robots.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "",
+          description: "Vedant Naik’s engineering projects include a solar car traction inverter, an autonomous blimp, soft robot sensors and LiDAR for autonomous racing.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Vedant K. Naik is a robotics developer, passionate about Autonomous Vehicle and Sustainibility.",
+          description: "Vedant Naik’s experience in drive inverter firmware at Tesla, automotive sensors at Lucid Motors and robotics research at Michigan State University.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
         },{id: "projects-autonomous-blimp-robot",
           title: 'Autonomous Blimp Robot',
-          description: "From hardware to high-fidelity simulation — design, modeling, and control of an autonomous indoor blimp platform.",
+          description: "I built a four-thruster blimp and simulated how a disturbance observer keeps it on a circular flight path when a steady force pushes it off course.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/autonomous-blimp-robot/";
             },},{id: "projects-foc-inverter-prototype",
           title: 'FOC Inverter Prototype',
-          description: "Field Oriented Control (FOC) motor controller development for solar racing applications",
+          description: "A bench prototype for the MSU Solar Racing Team’s motor controller, using an STM32 microcontroller and an FNA25060 power module.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/foc-inverter-prototype/";
             },},{id: "projects-lidar-point-visualizer-amp-processor",
           title: 'LiDAR Point Visualizer &amp;amp; Processor',
-          description: "Point cloud processing for object detection in autonomous racing.",
+          description: "We used LiDAR to correct race car positions in the RACECAR dataset, increasing usable training frames from about 14% to 95% in Scene 6.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/lidar-point-visualizer/";
             },},{id: "projects-proprioceptive-soft-robot-sensor-modelling",
           title: 'Proprioceptive Soft Robot Sensor Modelling',
-          description: "Compensation of nonlinear sensor dynamics in soft robotic actuators.",
+          description: "How three stretchable strain sensors and a time-delay neural network estimate the shape and tip position of a soft robotic arm.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/soft-robot-sensor-modelling/";
             },},{id: "projects-traction-inverter-foc-v2",
           title: 'Traction Inverter (FOC v2)',
-          description: "Second-generation SiC traction inverter for solar racing — improved power stage, control firmware, and system integration.",
+          description: "How we modeled the MSU solar car’s motor, built a silicon carbide inverter and demonstrated the first motor spin with six-step commutation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/traction-inverter-foc-v2/";
             },},{
@@ -67,7 +67,7 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/roboticvedant# your GitHub user name", "_blank");
+          window.open("https://github.com/roboticvedant", "_blank");
         },
       },{
         id: 'social-linkedin',
@@ -81,7 +81,7 @@ ninja.data = [{
         title: 'ORCID',
         section: 'Socials',
         handler: () => {
-          window.open("https://orcid.org/0009-0002-1231-8932# your ORCID ID", "_blank");
+          window.open("https://orcid.org/0009-0002-1231-8932", "_blank");
         },
       },{
         id: 'social-scholar',
