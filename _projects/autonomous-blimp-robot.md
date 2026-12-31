@@ -1,7 +1,8 @@
 ---
 layout: page
+math: true
 title: Autonomous Blimp Robot
-description: From hardware to high-fidelity simulation — design, modeling, and control of an autonomous indoor blimp platform.
+description: I built a four-thruster blimp and simulated how a disturbance observer keeps it on a circular flight path when a steady force pushes it off course.
 img: assets/img/blimp/blimp_robot.jpg
 additional_images:
   - assets/img/blimp/blimp_control_board_v1.png

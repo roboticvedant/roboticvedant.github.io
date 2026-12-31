@@ -244,7 +244,8 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt"]
+  # Sass already compresses main.css; a second pass is expensive for the icon fonts.
+  exclude: ["robots.txt", "assets/css/main.css"]
 
 # -----------------------------------------------------------------------------
 # Terser
@@ -394,7 +395,7 @@ enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
 enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
-enable_masonry: true # enables automatic project cards arrangement
+enable_masonry: false # Project cards use Bootstrap rows, not a Masonry grid.
 enable_math: true # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes

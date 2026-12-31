@@ -4,7 +4,7 @@
     "@type": "Person",
     "@id": {{ home | append: '#me' | jsonify }},
     "name": {{ site.title | jsonify }},
-    "alternateName": "Vedant K. Naik",
+    "alternateName": ["Vedant K. Naik", "roboticvedant"],
     "url": {{ home | jsonify }},
     "image": {{ site.og_image | absolute_url | jsonify }},
     "email": {{ site.data.socials.email | jsonify }},

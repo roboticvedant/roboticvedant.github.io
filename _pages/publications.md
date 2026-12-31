@@ -8,9 +8,7 @@ nav: true
 nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
+Our [soft arm experiments](/projects/soft-robot-sensor-modelling/) used stretchable sensors to estimate where the arm was bending. For BiPneu, I designed the board that measures pressure as the system inflates and deflates soft actuators. [Read the open-access BiPneu manuscript](https://arxiv.org/abs/2605.12804).
 
 {% include bib_search.liquid %}
 

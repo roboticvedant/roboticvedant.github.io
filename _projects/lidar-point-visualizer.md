@@ -1,7 +1,7 @@
 ---
 layout: page
 title: LiDAR Point Visualizer & Processor
-description: Point cloud processing for object detection in autonomous racing.
+description: We used LiDAR to correct race car positions in the RACECAR dataset, increasing usable training frames from about 14% to 95% in Scene 6.
 img: assets/img/lidar_ransac.png
 importance: 3
 category: PoliMOVE-MSU
