@@ -2,9 +2,7 @@
   type: map
   contents:
     - name: Full Name
-      value: Vedant K. Naik
-    # - name: Date of Birth
-    #   value: 7th September 2004
+      value: Vedant Naik
     - name: Languages
       value: English, Hindi, Gujarati
 
@@ -24,6 +22,11 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Software Engineer (Drive Inverter Firmware Team)
+      institution: Tesla, California, US
+      year: Jun26 - Present
+      description:
+        - Firmware for SiC traction inverters, focused on fault response and motor control.
     - title: Software Integration Engineer Intern (Drive Inverter Firmware Team)
       institution: Tesla, Palo Alto, California, US
       year: Aug25 - Dec25
@@ -35,7 +38,7 @@
       description:
         - Engineered a camera data collection system for the Lucid Gravity, for easy debugging and data collection for all cameras also providing an I2C
           interface for the camera to communicate with host computer for rapid prototyping and testing.
-        - Developed the testing setup for depth estimation sensing system for next generaltion of Lucid vehicles, utilizing a cost effective way to repurpose
+        - Developed the testing setup for depth estimation sensing system for next generation of Lucid vehicles, utilizing a cost effective way to repurpose
           existing camera packaging locations.
         - Root caused and resolved 5+ production camera issues by analysing the camera sensor level signals and also contributed with resolving the ISP
           issues by analysing the raw camera data and collaborating with the external ISP vendor, Image sensor manufacturer, module integrator and internal
@@ -43,7 +46,7 @@
         # - Supported the development of
     - title: Undergraduate Researcher
       institution: Smart Microsystems Lab, Michigan State University, East Lansing, Michigan, US
-      year: Aug23-Pr.
+      year: Aug23 - May26
       description:
         - Engineered an autonomous robotic blimp with 4-thruster configuration, IMU, WiFi, and LoRa connectivity;
           developed microcontroller PCB and firmware with micro-ROS architecture to streamline algorithm development

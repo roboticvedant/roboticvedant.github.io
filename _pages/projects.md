@@ -2,7 +2,8 @@
 layout: page
 title: projects
 permalink: /projects/
-description:
+seo_title: Firmware and Robotics Projects | Vedant Naik
+description: Vedant Naik’s engineering projects include a solar car traction inverter, an autonomous blimp, soft robot sensors and LiDAR for autonomous racing.
 nav: true
 nav_order: 3
 display_categories: [Solar Car, Smart Microsystems Lab, PoliMOVE-MSU]

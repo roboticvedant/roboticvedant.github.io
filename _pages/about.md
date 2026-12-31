@@ -1,23 +1,22 @@
 ---
 layout: about
 title: about
+seo_title: Vedant Naik | Firmware Engineer at Tesla
 permalink: /
-subtitle: Robotics &amp; automotive systems · firmware, motor control, autonomy
+subtitle: Firmware engineer · SiC traction inverters, motor control, embedded systems
 
 profile:
   align: right
   image: prof_pic_plain_shirt.jpg
-  image_alt: Vedant K. Naik - robotics and firmware engineer, Michigan State University
+  image_alt: Vedant Naik
   image_circular: false
   more_info: >
     <p>vedant(at)roboticvedant(dot)com</p>
-    <p>Michigan State University</p>
-    <p>College of Engineering</p>
-    <p>East Lansing, MI</p>
+    <p>Firmware Engineer · Drive Inverters</p>
+    <p>B.S. Electrical Engineering, Michigan State University</p>
+    <p>San Francisco Bay Area, CA</p>
 
-description: >
-  I want to build the next generation of disruptive automotive systems and lead the teams that do it. I model first, build second, and solve hard problems across electrical, mechanical, and software boundaries.
-keywords: Embedded Systems, Robotics, Autonomous Vehicles, Firmware, Motor Control, Soft Robotics, Machine Learning, MSU
+keywords: Embedded Systems, Firmware, Motor Control, Traction Inverter, SiC, Power Electronics, Robotics, Autonomous Vehicles, Soft Robotics, MSU
 
 news: false
 latest_posts: false
@@ -25,17 +24,18 @@ selected_papers: true
 social: true
 ---
 
-I'm an engineer drawn to hard technical problems in **robotics and automotive systems** — where firmware meets dynamics. My work spans motor control, power electronics, embedded perception, and autonomous platforms.
+I'm Vedant Naik, a firmware engineer on **Tesla's Drive Inverter Firmware team**. I work on motor control and how silicon carbide (SiC) traction inverters respond to faults.
 
-Most recently I was on Tesla's **Drive Inverter Firmware** team (Aug–Dec 2025), and before that an ADAS Sensor Hardware Engineer Intern at **Lucid Motors** (May–Aug 2025). At Michigan State, I research soft-robotic sensing at the [Smart Microsystems Lab](https://www.egr.msu.edu/sml/) under [Dr. Xiaobo Tan](https://www.egr.msu.edu/~xbtan/), and lead Electric Propulsion on the [MSU Solar Racing Team](https://msusolar.com/).
+I earned my B.S. in electrical engineering at **Michigan State University** in 2026. I led electric propulsion for the [MSU Solar Racing Team](https://msusolar.com/) and studied how soft robots sense their own motion with Dr. Xiaobo Tan at the [Smart Microsystems Lab](https://smlab.msu.edu/). I also worked on driver-assistance cameras as an intern at **Lucid Motors**.
 
-### What I'm working on
+## Selected work
 
-- **Traction Inverter v2** — SiC-based field-oriented-control inverter for the MSU Solar Car. First spin demonstrated at the Spring 2026 Design Day. [[project]](/projects/traction-inverter-foc-v2/)
-- **Autonomous Blimp Robot** — Hardware, micro-ROS firmware, 6-DOF dynamics, EHGO-based disturbance rejection, and a next-gen RPi CM4 + Teensy avionics platform at the Smart Microsystems Lab. [[project]](/projects/autonomous-blimp-robot/)
-- **Soft-Robot Proprioception** — Time-Delay Neural Network compensation of nonlinear stretchable strain sensors, published in _Smart Materials and Structures_ (2025). [[paper]](https://iopscience.iop.org/article/10.1088/1361-665X/adb2c7)
+- [Solar car traction inverter](/projects/traction-inverter-foc-v2/). I led controls and firmware development, from our [first motor controller prototype](/projects/foc-inverter-prototype/) to the SiC inverter we demonstrated at MSU's Spring 2026 Design Day.
+- [Autonomous blimp](/projects/autonomous-blimp-robot/). I built the control board and micro-ROS firmware and simulated how the blimp follows a path when disturbances push it off course.
+- [Soft robot sensing](/projects/soft-robot-sensor-modelling/). We used three stretchable sensors to estimate a soft arm's shape and tip position. Our [paper](https://doi.org/10.1088/1361-665X/adb2c7) appeared in _Smart Materials and Structures_ in 2025.
+- [BiPneu](/publications/). I designed an eight-channel pressure sensor board for a pneumatic system that controls both positive and negative pressure in soft robots.
 
-### Recognition
+## Recognition
 
 - **Board of Trustees Award**, 2026 — recognized for academic excellence (4.0 GPA). Coverage by the [MSU Board of Trustees](https://trustees.msu.edu/news-and-statements/2026/04/315-msu-graduates-receive-board-of-trustees-award), [MSU College of Engineering](https://engineering.msu.edu/news/trustees-honor-34-spartan-engineers-40-gpa-excellence), and [MSU Honors College](https://honorscollege.msu.edu/news/161-honors-students-board-of-trustees-award/).
 - **First Place**, 2025 MSU Undergraduate Research and Arts Forum (Engineering & CS)
@@ -43,6 +43,6 @@ Most recently I was on Tesla's **Drive Inverter Firmware** team (Aug–Dec 2025)
 - Tau Beta Pi Engineering Honor Society · Multiple-time Dean's List
 - Also profiled at [Smart Microsystems Lab](https://smlab.msu.edu/people/) · [ePowerHubs](https://www.epowerhubs.com/about-us)
 
-### Reach out
+## Reach out
 
-If you're working on **motor control, autonomous systems, embedded robotics, or anything where firmware and dynamics collide** — and want to compare notes, collaborate, or talk about opportunities — I'd love to hear from you. Email is the fastest path; links below.
+If you're working on motor control or robotics, I'd love to compare notes. You can find my [CV and résumé](/cv/) here or reach me by email below.
