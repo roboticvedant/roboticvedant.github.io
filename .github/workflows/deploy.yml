@@ -8,6 +8,9 @@ on:
     paths:
       - "assets/**"
       - "cv-source/**"
+      - "robots.txt"
+      - "image-sitemap.xml"
+      - "bin/check-seo.rb"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -37,6 +40,9 @@ on:
     paths:
       - "assets/**"
       - "cv-source/**"
+      - "robots.txt"
+      - "image-sitemap.xml"
+      - "bin/check-seo.rb"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -122,6 +128,9 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+
+      - name: Check rendered search metadata
+        run: bundle exec ruby bin/check-seo.rb
 
       - name: Purge unused CSS 🧹
         run: |

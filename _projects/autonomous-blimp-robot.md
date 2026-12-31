@@ -3,6 +3,8 @@ layout: page
 title: Autonomous Blimp Robot
 description: From hardware to high-fidelity simulation — design, modeling, and control of an autonomous indoor blimp platform.
 img: assets/img/blimp/blimp_robot.jpg
+additional_images:
+  - assets/img/blimp/blimp_control_board_v1.png
 importance: 1
 category: Smart Microsystems Lab
 related_publications: true
