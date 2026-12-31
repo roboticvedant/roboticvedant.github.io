@@ -52,4 +52,10 @@ end
 
 resume = JSON.parse(File.read("#{root}/assets/json/resume.json"))
 abort "Remove phone number from public résumé" if resume.fetch("basics").key?("phone")
+%w[Vedant_Naik_CV.pdf Vedant_Naik_Resume.pdf].each do |file|
+  # hyperref can write the title as octal-escaped UTF-16, so decode it first.
+  title = File.binread("#{root}/assets/pdf/#{file}")[%r{/Title\s*\((.*?)\)}m, 1].to_s
+  title = title.gsub(/\\(\d{3})/) { $1.oct.chr }.delete("\0")
+  abort "Missing name in the title of #{file}" unless title.include?("Vedant Naik")
+end
 puts "Checked metadata for #{urls.size} sitemap entries."
