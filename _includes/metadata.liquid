@@ -28,10 +28,10 @@
   <meta name="keywords" content="{{ page.keywords | default: site.keywords | escape }}">
 {% endif %}
 
+{% assign og_image = page.og_image | default: page.img | default: site.og_image | absolute_url %}
 {% if site.serve_og_meta %}
-  {% assign og_image = page.og_image | default: page.img | default: site.og_image | absolute_url %}
   <meta property="og:site_name" content="{{ site.title | escape }}">
-  <meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page.collection == 'posts' or page.collection == 'projects' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ page_title | escape }}">
   <meta property="og:url" content="{{ canonical | escape }}">
   <meta property="og:description" content="{{ description | escape }}">
@@ -53,7 +53,7 @@
         "@id": {{ home | append: '#website' | jsonify }},
         "url": {{ home | jsonify }},
         "name": {{ site.title | jsonify }},
-        "alternateName": "RoboticVedant",
+        "alternateName": ["RoboticVedant", "roboticvedant.com"],
         "author": { "@id": {{ home | append: '#me' | jsonify }} }
       }
     </script>
@@ -61,13 +61,18 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "{% if page.url == '/' %}ProfilePage{% elsif page.collection == 'posts' %}BlogPosting{% else %}WebPage{% endif %}",
+      "@type": "{% if page.url == '/' %}ProfilePage{% elsif page.collection == 'projects' %}Article{% elsif page.collection == 'posts' %}BlogPosting{% else %}WebPage{% endif %}",
       "url": {{ canonical | jsonify }},
       "name": {{ page_title | jsonify }},
       "description": {{ description | jsonify }},
       "isPartOf": { "@id": {{ home | append: '#website' | jsonify }} },
+      {% if page.collection == 'projects' %}
+        "headline": {{ page.title | jsonify }},
+        "image": {{ og_image | jsonify }},
+      {% endif %}
+      {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
       {% if page.url == '/' %}"mainEntity": { "@id": {{ home | append: '#me' | jsonify }} },{% endif %}
-      "author": { "@type": "Person", "@id": {{ home | append: '#me' | jsonify }}, "name": {{ site.title | jsonify }} }
+      "author": { "@type": "Person", "@id": {{ home | append: '#me' | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ home | jsonify }} }
     }
   </script>
 {% endif %}

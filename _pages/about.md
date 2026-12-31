@@ -33,7 +33,8 @@ I earned my B.S. in electrical engineering at **Michigan State University** in 2
 - [Solar car traction inverter](/projects/traction-inverter-foc-v2/). I led controls and firmware development, from our [first motor controller prototype](/projects/foc-inverter-prototype/) to the SiC inverter we demonstrated at MSU's Spring 2026 Design Day.
 - [Autonomous blimp](/projects/autonomous-blimp-robot/). I built the control board and micro-ROS firmware and simulated how the blimp follows a path when disturbances push it off course.
 - [Soft robot sensing](/projects/soft-robot-sensor-modelling/). We used three stretchable sensors to estimate a soft arm's shape and tip position. Our [paper](https://doi.org/10.1088/1361-665X/adb2c7) appeared in _Smart Materials and Structures_ in 2025.
-- [BiPneu](/publications/). I designed an eight-channel pressure sensor board for a pneumatic system that controls both positive and negative pressure in soft robots.
+- [BiPneu](/publications/#mei2026bipolar). I designed an eight-channel pressure sensor board for a pneumatic system that controls both positive and negative pressure in soft robots. Our [paper](https://doi.org/10.1109/TMECH.2026.3693622) appeared in _IEEE/ASME Transactions on Mechatronics_ in August 2026.
+- [LiDAR for autonomous racing](/projects/lidar-point-visualizer/). We corrected the positions of race cars in a training dataset. In one scene, that raised the share of usable frames from about 14% to 95%.
 
 ## Recognition
 

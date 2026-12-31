@@ -173,18 +173,21 @@
 <script defer src="{{ '/assets/js/common.js' | relative_url | bust_file_cache }}"></script>
 <script defer src="{{ '/assets/js/copy_code.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
 
-<!-- Jupyter Open External Links New Tab -->
-<script defer src="{{ '/assets/js/jupyter_new_tab.js' | relative_url | bust_file_cache }}"></script>
+{% if page.jupyter %}
+  <script defer src="{{ '/assets/js/jupyter_new_tab.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
 
 <!-- Badges -->
-{% if site.enable_publication_badges.altmetric %}
-  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-{% endif %}
-{% if site.enable_publication_badges.dimensions %}
-  <script async src="https://badge.dimensions.ai/badge.js"></script>
+{% if page.selected_papers or page.related_publications or page.url == '/publications/' %}
+  {% if site.enable_publication_badges.altmetric %}
+    <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+  {% endif %}
+  {% if site.enable_publication_badges.dimensions %}
+    <script async src="https://badge.dimensions.ai/badge.js"></script>
+  {% endif %}
 {% endif %}
 
-{% if site.enable_math %}
+{% if site.enable_math and page.math or page.pseudocode %}
   <!-- MathJax -->
   <script
     defer

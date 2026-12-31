@@ -11,6 +11,7 @@ on:
       - "robots.txt"
       - "image-sitemap.xml"
       - "bin/check-seo.rb"
+      - "_plugins/**"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -43,6 +44,7 @@ on:
       - "robots.txt"
       - "image-sitemap.xml"
       - "bin/check-seo.rb"
+      - "_plugins/**"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -76,6 +78,10 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+        with:
+          # Keep commit dates for the sitemap without fetching old image contents.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Sync publications bib for academic CV 🔗
         run: cp _bibliography/papers.bib cv-source/academic-cv/publications.bib
@@ -105,14 +111,8 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3"
           bundler-cache: true
-
-      - name: Setup Python 🐍
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-          cache: "pip"
 
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
@@ -125,7 +125,6 @@ jobs:
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
-          pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
 
@@ -143,6 +142,7 @@ jobs:
         with:
           folder: _site
           branch: gh-pages
+          clean-exclude: CNAME
 
       - name: Extract msu.url
         id: extract_url

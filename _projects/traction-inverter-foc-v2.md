@@ -1,7 +1,8 @@
 ---
 layout: page
+math: true
 title: Traction Inverter (FOC v2)
-description: Second-generation SiC traction inverter for solar racing — improved power stage, control firmware, and system integration.
+description: How we modeled the MSU solar car’s motor, built a silicon carbide inverter and demonstrated the first motor spin with six-step commutation.
 img: assets/img/LysanderInverter489/lysanderInverter3D_altium.jpg
 additional_images:
   - assets/img/LysanderInverter489/teamPic489FOC.jpg

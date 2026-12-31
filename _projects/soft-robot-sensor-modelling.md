@@ -31,7 +31,7 @@ We evaluated the sensor model and the complete arm separately. The model achieve
 📄 _Naik, V.K., Fairchild, P.R. and Tan, X., 2025._  
 **"Nonlinear compensation of stretchable strain sensors with application to proprioceptive sensing of soft robotic arm."**  
 _Smart Materials and Structures, IOP Publishing._  
-[Read the full paper →](https://iopscience.iop.org/article/10.1088/1361-665X/adb2c7)
+[Read the paper on stretchable strain sensors](https://doi.org/10.1088/1361-665X/adb2c7)
 
 ---
 

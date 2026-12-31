@@ -21,13 +21,27 @@ urls.each do |url|
   path = URI(url).path
   path += "index.html" if path.end_with?("/")
   page = Nokogiri::HTML5(File.read(root + path))
+  abort "Expected one main heading on #{url}" unless page.css("h1").size == 1
+  abort "Missing author in title on #{url}" unless page.title.include?("Vedant Naik")
   canonicals = page.css('link[rel="canonical"]').map { |link| link["href"] }
   abort "Wrong canonical for #{url}" unless canonicals == [url]
   abort "Missing description on #{url}" if page.at_css('meta[name="description"]')&.[]("content").to_s.strip.empty?
   abort "Missing image alt on #{url}" unless page.css("img:not([alt])").empty?
+  page.css("a[href], img[src]").each do |element|
+    link = element["href"] || element["src"]
+    next unless link.start_with?("/") && !link.start_with?("//")
+
+    target = link.split(/[?#]/).first
+    target += "index.html" if target.end_with?("/")
+    abort "Broken link on #{url}: #{link}" unless File.file?(root + target)
+  end
 
   data = page.css('script[type="application/ld+json"]').map { |script| JSON.parse(script.text) }
   abort "Missing structured data on #{url}" if data.empty?
+  if url.start_with?("#{home}projects/") && url != "#{home}projects/"
+    article = data.find { |item| item["@type"] == "Article" }
+    abort "Check project byline on #{url}" unless article&.dig("author", "url") == home
+  end
   next unless url == home
 
   %w[Person WebSite].each do |type|
