@@ -1,16 +1,15 @@
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
-    "name": "Vedant K. Naik",
-    "label": "Electrical Engineering (Robotics, Embedded Systems, Control)",
+    "name": "Vedant Naik",
+    "label": "Firmware Engineer at Tesla",
     "image": "",
     "email": "vedant@roboticvedant.com",
-    "phone": "(562) 350-5719",
     "url": "https://roboticvedant.com/",
-    "summary": "Electrical Engineering student specializing in robotics, embedded systems, and control, with hands-on experience in firmware, sensing hardware, and system prototyping.",
+    "summary": "I work on motor control and fault response for silicon carbide traction inverters at Tesla. My research at Michigan State University focused on soft robot sensing and autonomous flight.",
     "location": {
-      "city": "East Lansing",
-      "region": "Michigan",
+      "city": "San Francisco Bay Area",
+      "region": "California",
       "countryCode": "US"
     },
     "profiles": []
@@ -28,7 +27,7 @@
       "studyType": "Bachelor of Science",
       "startDate": "2022-08-XX",
       "endDate": "2026-05-XX",
-      "score": "",
+      "score": "4.0",
       "courses": [],
       "highlights": ["Activities and Societies: Tau Beta Pi Engineering Honor Society; MSU Solar Racing Team; PoliMOVE-MSU Autonomous Racing Team"]
     }
@@ -36,12 +35,22 @@
   "work": [
     {
       "name": "Tesla",
+      "url": "https://www.tesla.com/",
+      "location": "California, US",
+      "position": "Software Engineer (Drive Inverter Firmware Team)",
+      "startDate": "2026-06",
+      "highlights": ["Develop firmware for SiC traction inverters, focusing on motor control and fault response."]
+    },
+    {
+      "name": "Tesla",
       "location": "Palo Alto, California, US",
       "position": "Software Integration Engineer Intern (Drive Inverter Firmware Team)",
       "startDate": "2025-08-XX",
       "endDate": "2025-12-XX",
-      "summary": "Vehicle Software @ Tesla",
-      "highlights": ["Vehicle Software @ Tesla...."]
+      "highlights": [
+        "Worked with motor controls, hardware and firmware engineers to debug drive inverter faults and improve service routines.",
+        "Expanded processor-in-the-loop tests to cover additional motor models and supported drive inverter firmware integration and validation."
+      ]
     },
     {
       "name": "Lucid Motors",
@@ -61,7 +70,7 @@
       "location": "East Lansing, Michigan, US",
       "position": "Undergraduate Researcher",
       "startDate": "2023-08-XX",
-      "endDate": "2025-05-XX",
+      "endDate": "2026-05",
       "summary": "",
       "highlights": [
         "Engineered an autonomous robotic blimp with a 4-thruster configuration, IMU, WiFi, and LoRa connectivity; developed microcontroller PCB and firmware with a micro-ROS architecture to streamline algorithm development between low-level and high-level control systems.",
@@ -109,6 +118,12 @@
     }
   ],
   "awards": [
+    {
+      "title": "Board of Trustees Award",
+      "date": "2026",
+      "awarder": "Michigan State University",
+      "summary": "Graduated with a 4.0 GPA."
+    },
     {
       "title": "International Tuition Grant",
       "date": "2022-XX-XX",

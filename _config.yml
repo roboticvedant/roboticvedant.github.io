@@ -2,24 +2,17 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Vedant K. Naik
+title: Vedant Naik
 first_name: Vedant
-middle_name: K.
 last_name: Naik
 contact_note: >
   Best way to reach me is via email.
-description: >
-  Vedant K. Naik — building smart systems and solving hard problems. Work spans embedded systems, motor control, firmware, autonomous vehicles, and soft-robotics research.
+description: >-
+  Vedant Naik is a firmware engineer at Tesla working on motor control and fault response for SiC traction inverters. Explore his projects and robotics research.
 footer_text: >
-keywords: Vedant K. Naik, Vedant Naik, robotics, embedded systems, motor control, firmware, autonomous vehicles, ADAS, soft robotics, machine learning, Michigan State University, Tesla, Lucid Motors
+keywords: Vedant K. Naik, Vedant Naik, firmware engineer, embedded systems, motor control, traction inverter, SiC, power electronics, robotics, autonomous vehicles, ADAS, soft robotics, Michigan State University, Tesla, Lucid Motors
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
-
-# Profile pictures for random selection on page load
-profile_pictures:
-  - prof_pic_plain_shirt.jpg
-  - prof_pic_solar_shirt.jpg
-  - prof_pic_msu_coe_grad.jpg
+icon: favicon.png
 
 url: https://roboticvedant.com # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -189,6 +182,8 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - assets/jupyter/blog.ipynb
+  - assets/plotly/demo.html
   - bin/
   - cv-source/
   - CONTRIBUTING.md
@@ -249,7 +244,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  # exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt"]
 
 # -----------------------------------------------------------------------------
 # Terser

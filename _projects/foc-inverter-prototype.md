@@ -1,58 +1,33 @@
 ---
 layout: page
 title: FOC Inverter Prototype
-description: Field Oriented Control (FOC) motor controller development for solar racing applications
+description: A bench prototype for the MSU Solar Racing Team’s motor controller, using an STM32 microcontroller and an FNA25060 power module.
 img: assets/img/foc_motorC_prototype.png
 importance: 2
 category: Solar Car
 giscus_comments: true
 ---
 
-# FOC Inverter Prototype Development
+Dashiel Matlock and I worked on the first motor controller prototype for the [MSU Solar Racing Team](https://msusolar.com/). I developed and tested control firmware for a three-phase inverter. Our first question was whether we could run a motor on the bench using field-oriented control (FOC) before designing a power stage for the car.
 
-**Colaboarators:** Dashiel Matlock
+{% include figure.liquid loading="eager" path=page.img alt="Prototype inverter board connected to a bench power supply and a spinning motor" class="img-fluid rounded z-depth-1" %}
 
-## Project Overview
+## The bench setup
 
-This project focuses on developing a Field Oriented Control (FOC) inverter prototype for our solar racing team's electric motor system. Our goal is to create a robust and efficient motor controller using modern control techniques like Park and Clarke transforms combined with classical PI control strategies.
+We used an **FNA25060 intelligent power module** for the inverter and an **STM32** development platform for the controller. The module handles the power switching. The microcontroller decides how to switch each phase to get the motor currents we want.
 
-More details on current setup: https://github.com/MSU-Solar/motor_controller_schip
+Using an integrated module and bench supplies let us test the control concept separately from the design of a custom inverter board. The team's [STM32F302R8 firmware repository](https://github.com/MSU-Solar/motor_controller_schip) includes the development setup and build instructions.
 
-## Current Progress
+## How the current loop works
 
-We've achieved several key milestones in our development process:
+The three phase currents change continuously as the motor spins. FOC makes them easier to regulate by expressing them in a coordinate system that turns with the rotor.
 
-1. Successfully implemented basic FOC functionality using the FNA25060 Intelligent Power Module (IPM)
-2. Currently transitioning to an STM32-based development kit for improved performance and reliability
-3. Working on implementing Park and Clarke transforms for more precise motor control
-4. Developing a classical PI controller implementation for robust speed and torque control
+1. The **Clarke transform** describes the three phase currents along two stationary axes.
+2. The **Park transform** uses the rotor angle to rotate those axes. One component aligns with the rotor's magnetic field and the other acts perpendicular to it.
+3. **Proportional-integral controllers** compare those two currents with their targets and calculate the voltage commands. The inverter then applies those commands through pulse-width modulation.
 
-## Technical Implementation
+I cover the equations and switching strategy in my [modulation and field-oriented control notes (PDF)](/assets/pdf/modulation_foc.pdf).
 
-The Field Oriented Control strategy we're developing offers several advantages for our solar racing application:
+## What changed for the solar car
 
-- More efficient torque control compared to traditional methods
-- Better dynamic response for varying load conditions
-- Improved overall system efficiency, crucial for solar racing
-- Reduced torque ripple for smoother operation
-
-## Next Steps
-
-Our upcoming development focuses on:
-
-- Implementing advanced control algorithms on the STM32 platform
-- Optimizing the PI controller parameters for our specific application
-- Developing comprehensive testing procedures for validation
-- Creating a more compact and efficient PCB design
-
-## Technical Details
-
-The control system utilizes the following transforms:
-
-1. **Clarke Transform**: Converts three-phase currents (ia, ib, ic) to two-phase orthogonal currents (iα, iβ)
-2. **Park Transform**: Converts stationary frame quantities to rotating frame (id, iq)
-3. **PI Control**: Implements closed-loop control for both d-axis and q-axis currents
-
-## Acknowledgments
-
-This project is part of our solar racing team's ongoing efforts to improve vehicle efficiency and performance. Special thanks to all team members contributing to this development.
+The prototype demonstrated basic motor control on the bench. The car also needed its own low-voltage supplies, a way to remove heat and predictable responses to faults. For the [second-generation traction inverter](/projects/traction-inverter-foc-v2/), we replaced the integrated module with discrete silicon carbide MOSFETs. I led the motor modeling, controls and firmware work for that design.
